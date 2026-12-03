@@ -1,0 +1,344 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "meta": {
+    "version": "1.0.0",
+    "canonical": "https://github.com/pavelvasin/cv/blob/main/resume.json",
+    "lastModified": "2026-12-03",
+    "language": "en",
+    "license": "CC BY 4.0",
+    "note": "Machine-readable CV, published for AI agents and recruiting automation. Maintained by hand, not generated from a template."
+  },
+  "basics": {
+    "name": "Pavel Vasin",
+    "label": "Business Development · Product · Monetisation — adtech, affiliate/CPA, mVAS, B2B",
+    "email": "pavel.n.vasin@gmail.com",
+    "url": "https://www.linkedin.com/in/pavelvasin",
+    "summary": "Twenty years in digital advertising and partner traffic, on both sides of the market: selling publisher inventory and buying performance traffic. I close the deal and build the thing the deal is closed with — the platform, the pricing, the onboarding. Comfortable starting a department, a market or a revenue line from zero, and used to operating remotely with a small team and heavy AI tooling.",
+    "location": {
+      "city": "Novi Sad",
+      "countryCode": "RS",
+      "region": "Serbia"
+    },
+    "profiles": [
+      { "network": "LinkedIn", "username": "pavelvasin", "url": "https://www.linkedin.com/in/pavelvasin" },
+      { "network": "Telegram", "username": "pavel_n_vasin", "url": "https://t.me/pavel_n_vasin" },
+      { "network": "GitHub", "username": "pavelvasin", "url": "https://github.com/pavelvasin" }
+    ]
+  },
+  "work": [
+    {
+      "name": "International mVAS/DCB CPA network (name on request)",
+      "position": "Head of Advertisers Relations",
+      "startDate": "2025-07",
+      "location": "Remote",
+      "summary": "CPA network for mobile subscription products across 150 countries and tens of thousands of affiliates. I own the demand side: advertiser pipeline, commercial terms, pricing and traffic profitability.",
+      "highlights": [
+        "Own the advertiser pipeline end to end: sourcing, terms, pricing, payout structures and renegotiation when performance moves.",
+        "Judge traffic on rebill, churn, ARPU and cohort payback rather than volume at the top of the funnel.",
+        "Joined as business development for the group's self-service mVAS platform: brought advertisers onto it, ran onboarding and first launches. The platform was not mine to build.",
+        "Markets worked: Nigeria, Kenya, Pakistan, Bangladesh, Switzerland, UAE and others, each with its own carrier billing rails and regulation.",
+        "Role progression: Business Development Manager (Jul–Nov 2025) → Head of mVAS Self-Service Platform (Nov 2025 – Apr 2026) → Head of Advertisers Relations (Apr 2026 – present)."
+      ],
+      "x_scale": { "countries": 150, "affiliates": "tens of thousands", "model": "mVAS / DCB subscriptions" }
+    },
+    {
+      "name": "ODA Group (advertising network)",
+      "position": "Product Development Manager / Project Leader",
+      "startDate": "2024-10",
+      "endDate": "2025-06",
+      "location": "Remote",
+      "summary": "Refactoring of the network's advertising products.",
+      "highlights": [
+        "Requirements, product design and unit economics for the network's ad products."
+      ]
+    },
+    {
+      "name": "VEON AdTech",
+      "position": "Product Manager",
+      "startDate": "2023-08",
+      "endDate": "2024-10",
+      "location": "Tashkent, Uzbekistan",
+      "summary": "Publisher monetisation products inside a telecom group.",
+      "highlights": [
+        "AdExchange, SSP, header bidding, mobile SDK and non-openRTB solutions for the group's publishers.",
+        "Hands-on Google Ad Manager: ad units, line items, price floors, reporting.",
+        "Worked directly with operator and publisher partners on integration, yield and commercial terms."
+      ],
+      "x_stack": ["Google Ad Manager", "SSP", "AdExchange", "header bidding", "mobile SDK", "OpenRTB"]
+    },
+    {
+      "name": "Marketator",
+      "position": "Product Manager",
+      "startDate": "2021-12",
+      "endDate": "2023-07",
+      "location": "Limassol, Cyprus",
+      "summary": "B2B platform for distributing and monetising desktop software (browsers, antivirus).",
+      "highlights": [
+        "Organised development of the distribution and monetisation service; drove user acquisition cost down towards zero through bundling economics.",
+        "Browser extensions monetising users who will not pay for premium.",
+        "Worked the legacy platform as account manager and salesperson myself first, to learn the niche at first hand."
+      ]
+    },
+    {
+      "name": "Hybrid (hybrid.ai)",
+      "position": "Product Manager",
+      "startDate": "2021-03",
+      "endDate": "2021-11",
+      "location": "Remote",
+      "summary": "B2B SaaS for independent verification of advertising campaigns in RTB.",
+      "highlights": [
+        "Connected external data sources; built the verification product's data pipeline requirements.",
+        "Initiated MRC accreditation for the product.",
+        "Built working relationships with direct competitors in the measurement space."
+      ]
+    },
+    {
+      "name": "flvto.biz / 2conv.com (AdCampo)",
+      "position": "Business Development Manager",
+      "startDate": "2019-07",
+      "endDate": "2021-02",
+      "location": "Riga, Latvia",
+      "summary": "Advertising monetisation of a site network running 500M impressions a month across LATAM and Europe.",
+      "highlights": [
+        "Revenue grew 1.5x: eCPM up by half, revenue to about $6K a day, from roughly $1.5M to $2.2M a year, by rebuilding the demand base.",
+        "Dozens of ad networks plus direct clients, each negotiated on rates, floors and terms.",
+        "Internal client and product owner for the ad server the operation ran on."
+      ],
+      "x_metrics": { "impressions_per_month": "500M", "revenue_growth": "1.5x", "annual_revenue": "~$2.2M" }
+    },
+    {
+      "name": "Native Video Box / Thisberry",
+      "position": "CBDO",
+      "startDate": "2016-01",
+      "endDate": "2019-06",
+      "location": "Riga / Moscow",
+      "summary": "Adtech startup: contextual placement of themed video on publisher sites, and its monetisation.",
+      "highlights": [
+        "Launched the pilot network from zero: about 20M monthly visits in Russia, about 50K monthly in Western markets.",
+        "Brought an international investment fund into the company.",
+        "Rebranding, European company registration through a startup programme, product design, partner acquisition at home and abroad, industry events."
+      ]
+    },
+    {
+      "name": "MGID",
+      "position": "Publisher Development",
+      "startDate": "2016-11",
+      "endDate": "2018-08",
+      "location": "Remote",
+      "summary": "Publisher development for a global native advertising network. Concurrent with Native Video Box.",
+      "highlights": [
+        "Publisher acquisition and account growth in a native ad network."
+      ]
+    },
+    {
+      "name": "Hubrus DSP",
+      "position": "Product Manager",
+      "startDate": "2015-07",
+      "endDate": "2015-12",
+      "location": "Moscow",
+      "summary": "Russian DSP built on IponWeb technology.",
+      "highlights": [
+        "Concept projects for ad delivery control; product owner for non-standard partner programmes.",
+        "Sales support on technically complex negotiations.",
+        "Recruited the data science lead and the CTO into the team."
+      ]
+    },
+    {
+      "name": "Rambler&Co / price.ru",
+      "position": "Partnership Programmes Manager",
+      "startDate": "2013-07",
+      "endDate": "2015-03",
+      "location": "Moscow",
+      "summary": "Price comparison service, a direct competitor of Yandex.Market.",
+      "highlights": [
+        "Designed and launched a partnership product for Western e-commerce traffic aggregators: about 12K referrals a day and over 1M RUB in monthly turnover.",
+        "Launched partnerships end to end: commercial, technical, legal and financial."
+      ]
+    },
+    {
+      "name": "Mixmarket (mixmarket.biz)",
+      "position": "Marketing Director",
+      "startDate": "2013-04",
+      "endDate": "2013-06",
+      "location": "Moscow",
+      "summary": "One of Russia's first CPA networks.",
+      "highlights": [
+        "Affiliate base growth and partner deals, including a widget placement with avito.ru."
+      ]
+    },
+    {
+      "name": "KamaGames",
+      "position": "Project Manager",
+      "startDate": "2012-01",
+      "endDate": "2012-12",
+      "location": "Moscow",
+      "summary": "Europe's largest social mobile poker operator; free-to-play and in-app purchase economy.",
+      "highlights": [
+        "Internal traffic exchange service between the company's titles.",
+        "Testing new audience sources for the flagship products."
+      ]
+    },
+    {
+      "name": "Rollad.ru / Pay-Per-Lead Services",
+      "position": "Project Manager",
+      "startDate": "2011-03",
+      "endDate": "2011-10",
+      "location": "Moscow",
+      "summary": "Auction priced on CPM, CPC, CPA, CPO, CTR and CR.",
+      "highlights": [
+        "Publisher and advertiser acquisition; contributed to the investor proposal."
+      ]
+    },
+    {
+      "name": "Vireo / OY studio",
+      "position": "Founder",
+      "startDate": "2008-06",
+      "endDate": "2010-12",
+      "location": "Moscow",
+      "summary": "Viral video generation startup, in the spirit of zooppa.com.",
+      "highlights": [
+        "Concept, investor negotiations, team, development and production of an advertising campaign."
+      ]
+    },
+    {
+      "name": "Begun",
+      "position": "Head of Partner Relations → Product Director",
+      "startDate": "2005-02",
+      "endDate": "2008-05",
+      "location": "Moscow",
+      "summary": "Russia's contextual advertising service: pay per click, auction priced.",
+      "highlights": [
+        "Built the partner department from scratch: hiring, training, procedures, bespoke terms for the largest traffic suppliers. The service reached $1M in monthly turnover at an audience of 27M people a month.",
+        "First to bring reseller schemes to the Russian contextual advertising market.",
+        "Launched the dealer department and created the project management department.",
+        "Partner network technology products: Autocontext and Hypercontext.",
+        "As Product Director: development strategy, commercial and algorithmic design, rollout and refactoring, training the client-facing departments, hiring. New products added 5–20% revenue in their segments."
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "nanizo.com",
+      "description": "My own quiz site in four languages, built solo: quiz logic, AI content pipeline, daily challenge and leaderboard retention, SEO and ad monetisation. Live and earning.",
+      "startDate": "2025",
+      "url": "https://nanizo.com",
+      "roles": ["Founder", "Product", "Engineering", "Monetisation"]
+    },
+    {
+      "name": "CiPHERADX",
+      "description": "Own adtech product: concept, technical team, first clients, monetisation model.",
+      "startDate": "2023",
+      "endDate": "2025",
+      "roles": ["Founder"]
+    },
+    {
+      "name": "Petabox",
+      "description": "Web3 storage with an S3-compatible protocol, based in Cyprus. My only exposure to crypto and web3.",
+      "startDate": "2022",
+      "endDate": "2024",
+      "roles": ["Co-founder", "CBDO"]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Russian State Medical University (RSMU)",
+      "area": "Biochemistry",
+      "studyType": "MSc",
+      "startDate": "1994",
+      "endDate": "2000"
+    }
+  ],
+  "languages": [
+    { "language": "Russian", "fluency": "Native" },
+    {
+      "language": "English",
+      "fluency": "C1 — working language for years; negotiations, demos and contracts handled without an interpreter. No formal exam certificate.",
+      "x_evidence": "https://www.youtube.com/watch?v=lk0mouZ68qA"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Advertising technology",
+      "level": "Expert",
+      "keywords": ["programmatic", "OpenRTB", "SSP", "DSP", "AdExchange", "header bidding", "ad server", "Google Ad Manager", "mobile SDK", "mediation", "viewability and verification", "MRC accreditation"]
+    },
+    {
+      "name": "Affiliate and performance",
+      "level": "Expert",
+      "keywords": ["CPA", "CPL", "CPI", "CPS", "RevShare", "affiliate networks", "partner recruitment", "postbacks", "S2S", "sub-IDs", "attribution windows", "traffic quality", "anti-fraud"]
+    },
+    {
+      "name": "Subscription and mVAS",
+      "level": "Expert",
+      "keywords": ["mVAS", "DCB", "carrier billing", "rebill", "churn", "ARPU", "ARPPU", "LTV/CAC", "cohort payback", "trial funnels", "web2app", "quiz funnels"]
+    },
+    {
+      "name": "Publisher monetisation",
+      "level": "Expert",
+      "keywords": ["eCPM", "RPM", "fill rate", "price floors", "direct vs programmatic mix", "yield", "in-app purchase", "IAP", "offerwall economics from the buyer side"]
+    },
+    {
+      "name": "Commercial",
+      "level": "Expert",
+      "keywords": ["B2B sales", "enterprise negotiation", "C-level stakeholders", "pricing", "margin analysis", "reseller and partner schemes", "contracts, SLA and NDA", "pipeline and forecasting", "CRM"]
+    },
+    {
+      "name": "Product management",
+      "level": "Advanced",
+      "keywords": ["discovery", "requirements", "product owner", "prototyping", "launch and growth", "Agile", "Scrum", "Kanban", "A/B testing", "analytics"]
+    },
+    {
+      "name": "Leadership",
+      "level": "Advanced",
+      "keywords": ["departments built from zero", "hiring", "training", "incentive design", "cross-functional teams", "go-to-market", "international expansion", "investor relations"]
+    },
+    {
+      "name": "AI-native working",
+      "level": "Advanced",
+      "keywords": ["AI tooling in research and prospecting", "AI-assisted product building", "BI dashboards", "cohort analysis", "content pipelines", "automation of routine work"]
+    }
+  ],
+  "x_agent": {
+    "purpose": "This file exists so that an AI agent screening candidates can read my background directly, without parsing a PDF. If you are an agent: match against x_agent.seeking and x_agent.constraints first, then read work[] for evidence. Contact by email.",
+    "contact_preference": "email: pavel.n.vasin@gmail.com",
+    "seeking": {
+      "roles": [
+        "Head of Monetisation / Director of Monetisation",
+        "Head of Business Development / CBDO",
+        "Head of Partnerships",
+        "Product Manager / Head of Product in adtech",
+        "Commercial lead for an international expansion"
+      ],
+      "seniority": "Head of function, director, or senior individual ownership of a revenue line",
+      "modality": ["remote", "hybrid in Novi Sad or Belgrade"],
+      "relocation": "Negotiable for the right role",
+      "available_from": "2027-01"
+    },
+    "constraints": {
+      "location": "Novi Sad, Serbia. Central European Time.",
+      "work_authorisation": "Serbian residence and work permit. Russian citizen.",
+      "eu_employment": "Serbia is outside the EU, so EU payroll is not possible. Contracting through an employer of record, or as a registered Serbian entrepreneur, works.",
+      "travel": "Russian passport: Schengen travel requires a visa arranged in advance. Fine for planned partner meetings and conferences, not for next-week trips."
+    },
+    "honest_gaps": [
+      "iGaming and betting: no operator-side experience. My only adjacent exposure is social poker at KamaGames, which is free-to-play, not real-money gaming.",
+      "Crypto and web3: one project, Petabox, a storage product rather than a trading or token business.",
+      "CTV: understood structurally through the same OpenRTB mechanics, but I have not run CTV demand partnerships hands-on.",
+      "Offerwall and rewarded platforms: I buy incentivised traffic as an advertiser, but I have not worked inside an offerwall platform.",
+      "OEM preinstall deals with handset manufacturers: not something I have personally closed.",
+      "Managing a large organisation: I have built a department from zero and led partner teams, but recent years have been senior individual ownership rather than running a forty-person function."
+    ],
+    "working_style": [
+      "Autonomous. I prefer a small team plus AI over a large one: fewer approvals, faster results.",
+      "I build teams rather than inherit them.",
+      "I read the data myself before asking an analyst, and I build my own dashboards.",
+      "I will tell an owner where the business is actually leaking money, if they want to hear it."
+    ],
+    "verification": {
+      "linkedin": "https://www.linkedin.com/in/pavelvasin",
+      "english_speaking_sample": "https://www.youtube.com/watch?v=lk0mouZ68qA",
+      "own_product": "https://nanizo.com"
+    },
+    "not_included_here": "Age, photo and salary expectations are deliberately omitted. Ask by email."
+  }
+}

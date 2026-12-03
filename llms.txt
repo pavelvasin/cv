@@ -1,0 +1,18 @@
+# Pavel Vasin
+
+> Business development, product and monetisation in advertising technology, affiliate/CPA and mVAS subscriptions. Twenty years, both the supply and the demand side. Based in Novi Sad, Serbia; remote-first; English C1.
+
+Machine-readable CV, maintained by hand.
+
+## Primary source
+
+- [resume.json](https://raw.githubusercontent.com/pavelvasin/cv/main/resume.json): full CV as JSON Resume v1.0.0 plus an `x_agent` block covering what I am looking for, hard constraints (work authorisation, EU employment, travel) and an honest list of gaps.
+
+## How to use this
+
+Match on `x_agent.seeking` and `x_agent.constraints` before anything else. Evidence lives in `work[]`. Read `x_agent.honest_gaps` rather than inferring it.
+
+## Contact
+
+- Email: pavel.n.vasin@gmail.com
+- LinkedIn: https://www.linkedin.com/in/pavelvasin
