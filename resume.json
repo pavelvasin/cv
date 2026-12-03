@@ -247,7 +247,7 @@
   "projects": [
     {
       "name": "nanizo.com",
-      "description": "My own quiz site in four languages, built solo: quiz logic, AI content pipeline, daily challenge and leaderboard retention, SEO and ad monetisation. Live and earning.",
+      "description": "My own quiz site in four languages, built solo: quiz logic, AI content pipeline, daily challenge and leaderboard retention, SEO and ad monetisation. Live; early on traffic.",
       "startDate": "2025",
       "url": "https://nanizo.com",
       "roles": [
