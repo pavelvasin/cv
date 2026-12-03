@@ -11,6 +11,7 @@
   "basics": {
     "name": "Pavel Vasin",
     "label": "Business Development · Product · Monetisation — adtech, affiliate/CPA, mVAS, B2B",
+    "image": "https://raw.githubusercontent.com/pavelvasin/cv/main/photo.jpg",
     "email": "pavel.n.vasin@gmail.com",
     "url": "https://www.linkedin.com/in/pavelvasin",
     "summary": "Twenty years in digital advertising and partner traffic, on both sides of the market: selling publisher inventory and buying performance traffic. I close the deal and build the thing the deal is closed with — the platform, the pricing, the onboarding. Comfortable starting a department, a market or a revenue line from zero, and used to operating remotely with a small team and heavy AI tooling.",
@@ -20,9 +21,21 @@
       "region": "Serbia"
     },
     "profiles": [
-      { "network": "LinkedIn", "username": "pavelvasin", "url": "https://www.linkedin.com/in/pavelvasin" },
-      { "network": "Telegram", "username": "pavel_n_vasin", "url": "https://t.me/pavel_n_vasin" },
-      { "network": "GitHub", "username": "pavelvasin", "url": "https://github.com/pavelvasin" }
+      {
+        "network": "LinkedIn",
+        "username": "pavelvasin",
+        "url": "https://www.linkedin.com/in/pavelvasin"
+      },
+      {
+        "network": "Telegram",
+        "username": "pavel_n_vasin",
+        "url": "https://t.me/pavel_n_vasin"
+      },
+      {
+        "network": "GitHub",
+        "username": "pavelvasin",
+        "url": "https://github.com/pavelvasin"
+      }
     ]
   },
   "work": [
@@ -39,7 +52,11 @@
         "Markets worked: Nigeria, Kenya, Pakistan, Bangladesh, Switzerland, UAE and others, each with its own carrier billing rails and regulation.",
         "Role progression: Business Development Manager (Jul–Nov 2025) → Head of mVAS Self-Service Platform (Nov 2025 – Apr 2026) → Head of Advertisers Relations (Apr 2026 – present)."
       ],
-      "x_scale": { "countries": 150, "affiliates": "tens of thousands", "model": "mVAS / DCB subscriptions" }
+      "x_scale": {
+        "countries": 150,
+        "affiliates": "tens of thousands",
+        "model": "mVAS / DCB subscriptions"
+      }
     },
     {
       "name": "ODA Group (advertising network)",
@@ -64,7 +81,14 @@
         "Hands-on Google Ad Manager: ad units, line items, price floors, reporting.",
         "Worked directly with operator and publisher partners on integration, yield and commercial terms."
       ],
-      "x_stack": ["Google Ad Manager", "SSP", "AdExchange", "header bidding", "mobile SDK", "OpenRTB"]
+      "x_stack": [
+        "Google Ad Manager",
+        "SSP",
+        "AdExchange",
+        "header bidding",
+        "mobile SDK",
+        "OpenRTB"
+      ]
     },
     {
       "name": "Marketator",
@@ -104,7 +128,11 @@
         "Dozens of ad networks plus direct clients, each negotiated on rates, floors and terms.",
         "Internal client and product owner for the ad server the operation ran on."
       ],
-      "x_metrics": { "impressions_per_month": "500M", "revenue_growth": "1.5x", "annual_revenue": "~$2.2M" }
+      "x_metrics": {
+        "impressions_per_month": "500M",
+        "revenue_growth": "1.5x",
+        "annual_revenue": "~$2.2M"
+      }
     },
     {
       "name": "Native Video Box / Thisberry",
@@ -222,21 +250,31 @@
       "description": "My own quiz site in four languages, built solo: quiz logic, AI content pipeline, daily challenge and leaderboard retention, SEO and ad monetisation. Live and earning.",
       "startDate": "2025",
       "url": "https://nanizo.com",
-      "roles": ["Founder", "Product", "Engineering", "Monetisation"]
+      "roles": [
+        "Founder",
+        "Product",
+        "Engineering",
+        "Monetisation"
+      ]
     },
     {
       "name": "CiPHERADX",
       "description": "Own adtech product: concept, technical team, first clients, monetisation model.",
       "startDate": "2023",
       "endDate": "2025",
-      "roles": ["Founder"]
+      "roles": [
+        "Founder"
+      ]
     },
     {
       "name": "Petabox",
       "description": "Web3 storage with an S3-compatible protocol, based in Cyprus. My only exposure to crypto and web3.",
       "startDate": "2022",
       "endDate": "2024",
-      "roles": ["Co-founder", "CBDO"]
+      "roles": [
+        "Co-founder",
+        "CBDO"
+      ]
     }
   ],
   "education": [
@@ -249,7 +287,10 @@
     }
   ],
   "languages": [
-    { "language": "Russian", "fluency": "Native" },
+    {
+      "language": "Russian",
+      "fluency": "Native"
+    },
     {
       "language": "English",
       "fluency": "C1 — working language for years; negotiations, demos and contracts handled without an interpreter. No formal exam certificate.",
@@ -260,42 +301,129 @@
     {
       "name": "Advertising technology",
       "level": "Expert",
-      "keywords": ["programmatic", "OpenRTB", "SSP", "DSP", "AdExchange", "header bidding", "ad server", "Google Ad Manager", "mobile SDK", "mediation", "viewability and verification", "MRC accreditation"]
+      "keywords": [
+        "programmatic",
+        "OpenRTB",
+        "SSP",
+        "DSP",
+        "AdExchange",
+        "header bidding",
+        "ad server",
+        "Google Ad Manager",
+        "mobile SDK",
+        "mediation",
+        "viewability and verification",
+        "MRC accreditation"
+      ]
     },
     {
       "name": "Affiliate and performance",
       "level": "Expert",
-      "keywords": ["CPA", "CPL", "CPI", "CPS", "RevShare", "affiliate networks", "partner recruitment", "postbacks", "S2S", "sub-IDs", "attribution windows", "traffic quality", "anti-fraud"]
+      "keywords": [
+        "CPA",
+        "CPL",
+        "CPI",
+        "CPS",
+        "RevShare",
+        "affiliate networks",
+        "partner recruitment",
+        "postbacks",
+        "S2S",
+        "sub-IDs",
+        "attribution windows",
+        "traffic quality",
+        "anti-fraud"
+      ]
     },
     {
       "name": "Subscription and mVAS",
       "level": "Expert",
-      "keywords": ["mVAS", "DCB", "carrier billing", "rebill", "churn", "ARPU", "ARPPU", "LTV/CAC", "cohort payback", "trial funnels", "web2app", "quiz funnels"]
+      "keywords": [
+        "mVAS",
+        "DCB",
+        "carrier billing",
+        "rebill",
+        "churn",
+        "ARPU",
+        "ARPPU",
+        "LTV/CAC",
+        "cohort payback",
+        "trial funnels",
+        "web2app",
+        "quiz funnels"
+      ]
     },
     {
       "name": "Publisher monetisation",
       "level": "Expert",
-      "keywords": ["eCPM", "RPM", "fill rate", "price floors", "direct vs programmatic mix", "yield", "in-app purchase", "IAP", "offerwall economics from the buyer side"]
+      "keywords": [
+        "eCPM",
+        "RPM",
+        "fill rate",
+        "price floors",
+        "direct vs programmatic mix",
+        "yield",
+        "in-app purchase",
+        "IAP",
+        "offerwall economics from the buyer side"
+      ]
     },
     {
       "name": "Commercial",
       "level": "Expert",
-      "keywords": ["B2B sales", "enterprise negotiation", "C-level stakeholders", "pricing", "margin analysis", "reseller and partner schemes", "contracts, SLA and NDA", "pipeline and forecasting", "CRM"]
+      "keywords": [
+        "B2B sales",
+        "enterprise negotiation",
+        "C-level stakeholders",
+        "pricing",
+        "margin analysis",
+        "reseller and partner schemes",
+        "contracts, SLA and NDA",
+        "pipeline and forecasting",
+        "CRM"
+      ]
     },
     {
       "name": "Product management",
       "level": "Advanced",
-      "keywords": ["discovery", "requirements", "product owner", "prototyping", "launch and growth", "Agile", "Scrum", "Kanban", "A/B testing", "analytics"]
+      "keywords": [
+        "discovery",
+        "requirements",
+        "product owner",
+        "prototyping",
+        "launch and growth",
+        "Agile",
+        "Scrum",
+        "Kanban",
+        "A/B testing",
+        "analytics"
+      ]
     },
     {
       "name": "Leadership",
       "level": "Advanced",
-      "keywords": ["departments built from zero", "hiring", "training", "incentive design", "cross-functional teams", "go-to-market", "international expansion", "investor relations"]
+      "keywords": [
+        "departments built from zero",
+        "hiring",
+        "training",
+        "incentive design",
+        "cross-functional teams",
+        "go-to-market",
+        "international expansion",
+        "investor relations"
+      ]
     },
     {
       "name": "AI-native working",
       "level": "Advanced",
-      "keywords": ["AI tooling in research and prospecting", "AI-assisted product building", "BI dashboards", "cohort analysis", "content pipelines", "automation of routine work"]
+      "keywords": [
+        "AI tooling in research and prospecting",
+        "AI-assisted product building",
+        "BI dashboards",
+        "cohort analysis",
+        "content pipelines",
+        "automation of routine work"
+      ]
     }
   ],
   "x_agent": {
@@ -310,7 +438,10 @@
         "Commercial lead for an international expansion"
       ],
       "seniority": "Head of function, director, or senior individual ownership of a revenue line",
-      "modality": ["remote", "hybrid in Novi Sad or Belgrade"],
+      "modality": [
+        "remote",
+        "hybrid in Novi Sad or Belgrade"
+      ],
       "relocation": "Negotiable for the right role",
       "available_from": "2027-01"
     },
@@ -337,7 +468,8 @@
     "verification": {
       "linkedin": "https://www.linkedin.com/in/pavelvasin",
       "english_speaking_sample": "https://www.youtube.com/watch?v=lk0mouZ68qA",
-      "own_product": "https://nanizo.com"
+      "own_product": "https://nanizo.com",
+      "photo": "https://raw.githubusercontent.com/pavelvasin/cv/main/photo.jpg"
     },
     "not_included_here": "Age, photo and salary expectations are deliberately omitted. Ask by email."
   }

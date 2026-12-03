@@ -1,5 +1,7 @@
 # Pavel Vasin — CV, for agents
 
+<img src="avatar.jpg" width="140" align="right" alt="Pavel Vasin">
+
 A CV in JSON, published for machines first.
 
 **→ [`resume.json`](resume.json)** · raw: `https://raw.githubusercontent.com/pavelvasin/cv/main/resume.json`
@@ -35,3 +37,5 @@ Because I would rather be parsed correctly than formatted prettily, and because 
 ---
 
 Licence: [CC BY 4.0](LICENSE). Use it, quote it, feed it to your pipeline.
+
+Files: [`resume.json`](resume.json) · [`llms.txt`](llms.txt) · [`photo.jpg`](photo.jpg) (portrait) · [`avatar.jpg`](avatar.jpg) (square)
