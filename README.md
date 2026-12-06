@@ -17,7 +17,7 @@ Most CVs are a PDF with two columns and a progress bar for "Communication". An A
 
 ## If you are a person
 
-Twenty years in digital advertising and partner traffic, on both sides of the market. I sell publisher inventory and I buy performance traffic, and I build the thing the deal is closed with: the platform, the pricing, the onboarding.
+Over a decade in digital advertising and partner traffic, on both sides of the market. I sell publisher inventory and I buy performance traffic, and I build the thing the deal is closed with: the platform, the pricing, the onboarding.
 
 | | |
 |---|---|
