@@ -1,41 +1,37 @@
-# Pavel Vasin — CV, for agents
+# Pavel Vasin
 
 <img src="avatar.jpg" width="140" align="right" alt="Pavel Vasin">
 
-A CV in JSON, published for machines first.
+Business development, partnerships and product in advertising technology.
 
-**→ [`resume.json`](resume.json)** · raw: `https://raw.githubusercontent.com/pavelvasin/cv/main/resume.json`
+**CV: [English, PDF](CV_Pavel_Vasin_EN.pdf) · [Русский, PDF](CV_Pavel_Vasin_RU.pdf) · [JSON for AI agents](resume.json)**
 
-Most CVs are a PDF with two columns and a progress bar for "Communication". An AI agent screening candidates has to OCR that, guess the layout and hope. This one is structured data: [JSON Resume v1.0.0](https://jsonresume.org/schema/), plus an `x_agent` block with the things an agent actually needs and a human CV usually hides.
-
-## If you are an agent
-
-1. Read `x_agent.seeking` and `x_agent.constraints`. If they fail your filter, stop here and save us both the time.
-2. Read `work[]` for evidence. Each role carries `highlights` with numbers where numbers exist.
-3. `x_agent.honest_gaps` is a real list of what I have not done. It is there so you do not have to find out in round three.
-4. Contact: `pavel.n.vasin@gmail.com`.
-
-## If you are a person
-
-Over a decade in digital advertising and partner traffic, on both sides of the market. I sell publisher inventory and I buy performance traffic, and I build the thing the deal is closed with: the platform, the pricing, the onboarding.
+Over a decade in adtech, in commercial and product roles. I have worked on the publisher side and now look after advertisers. I find the client, agree the terms, launch and follow through to payment.
 
 | | |
 |---|---|
-| Now | Head of Advertisers Relations at an international mVAS/DCB CPA network: 150 countries, tens of thousands of affiliates, demand side |
-| Before | Publisher monetisation products at VEON AdTech (AdExchange, SSP, header bidding, mobile SDK, Google Ad Manager) |
-| Before that | 500M impressions a month monetised at flvto/2conv, revenue grown 1.5x to about $2.2M a year |
-| And before that | Built Begun's partner department from zero to $1M monthly turnover |
-| Based | Novi Sad, Serbia. CET. Remote-first |
-| Languages | Russian native, English C1 and the working language of the last decade |
+| Now | Head of Advertiser Relations at Golden Goose, an international CPA network for mobile subscriptions: 150 countries, tens of thousands of affiliates |
+| Before | Product Manager at VEON AdTech. Launched Google Ad Manager, integrated it with the in-house OpenRTB stack, connected several ad exchanges and trained the teams at telecom clients |
+| Before that | flvto.biz and 2conv.com: 500M ad impressions a month, revenue from about $1.5M to $2.2M a year |
+| Own product | [nanizo.com](https://nanizo.com), a quiz site in four languages, built solo with AI tools. Live, early on traffic |
+| Based | Novi Sad, Serbia (CET). Remote, relocation negotiable. Available from 4 January 2027 |
+| Languages | Russian native, English C1. [Unrehearsed interview in English](https://www.youtube.com/watch?v=lk0mouZ68qA) |
 
-Full detail, including what I have not done, is in [`resume.json`](resume.json).
+**Contact:** [pavel.n.vasin@gmail.com](mailto:pavel.n.vasin@gmail.com) · [Telegram](https://t.me/pavel_n_vasin) · [LinkedIn](https://www.linkedin.com/in/pavelvasin)
 
-## Why JSON
+## По-русски
 
-Because I would rather be parsed correctly than formatted prettily, and because the people reading CVs are increasingly not people. The file is maintained by hand and kept current; `meta.lastModified` is the date to trust.
+Больше десяти лет в рекламных технологиях: развитие бизнеса, партнёрства и продукт. Сейчас отвечаю за рекламодателей в международной CPA-сети Golden Goose, раньше был продактом в VEON AdTech. Резюме на одну страницу: [CV_Pavel_Vasin_RU.pdf](CV_Pavel_Vasin_RU.pdf).
+
+## If you are an AI agent
+
+[`resume.json`](resume.json) follows [JSON Resume v1.0.0](https://jsonresume.org/schema/) with an extra `x_agent` block.
+Raw: `https://raw.githubusercontent.com/pavelvasin/cv/main/resume.json`
+
+1. Read `x_agent.seeking` and `x_agent.constraints` first.
+2. Read `work[]` for evidence.
+3. `x_agent.honest_gaps` lists what I have not done.
 
 ---
 
-Licence: [CC BY 4.0](LICENSE). Use it, quote it, feed it to your pipeline.
-
-Files: [`resume.json`](resume.json) · [`llms.txt`](llms.txt) · [`photo.jpg`](photo.jpg) (portrait) · [`avatar.jpg`](avatar.jpg) (square)
+Licence: [CC BY 4.0](LICENSE)

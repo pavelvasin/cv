@@ -1,12 +1,17 @@
 # Pavel Vasin
 
-> Business development, product and monetisation in advertising technology, affiliate/CPA and mVAS subscriptions. Over a decade, both the supply and the demand side. Based in Novi Sad, Serbia; remote-first; English C1.
+> Business development, partnerships and product in advertising technology, affiliate/CPA and mobile subscriptions. Over a decade, on the publisher side and in advertiser relations. Based in Novi Sad, Serbia; remote-first; English C1.
 
 Machine-readable CV, maintained by hand.
 
 ## Primary source
 
 - [resume.json](https://raw.githubusercontent.com/pavelvasin/cv/main/resume.json): full CV as JSON Resume v1.0.0 plus an `x_agent` block covering what I am looking for, hard constraints (work authorisation, EU employment, travel) and an honest list of gaps.
+
+## PDF versions
+
+- [English](https://raw.githubusercontent.com/pavelvasin/cv/main/CV_Pavel_Vasin_EN.pdf)
+- [Russian](https://raw.githubusercontent.com/pavelvasin/cv/main/CV_Pavel_Vasin_RU.pdf)
 
 ## How to use this
 

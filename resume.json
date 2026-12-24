@@ -3,18 +3,18 @@
   "meta": {
     "version": "1.0.0",
     "canonical": "https://github.com/pavelvasin/cv/blob/main/resume.json",
-    "lastModified": "2026-12-03",
+    "lastModified": "2026-12-24",
     "language": "en",
     "license": "CC BY 4.0",
     "note": "Machine-readable CV, published for AI agents and recruiting automation. Maintained by hand, not generated from a template."
   },
   "basics": {
     "name": "Pavel Vasin",
-    "label": "Business Development · Product · Monetisation — adtech, affiliate/CPA, mVAS, B2B",
+    "label": "Business Development · Partnerships · Product: adtech, affiliate/CPA, mobile subscriptions",
     "image": "https://raw.githubusercontent.com/pavelvasin/cv/main/photo.jpg",
     "email": "pavel.n.vasin@gmail.com",
     "url": "https://www.linkedin.com/in/pavelvasin",
-    "summary": "Over a decade in digital advertising and partner traffic, on both sides of the market: selling publisher inventory and buying performance traffic. I close the deal and build the thing the deal is closed with — the platform, the pricing, the onboarding. Comfortable starting a department, a market or a revenue line from zero, and used to operating remotely with a small team and heavy AI tooling.",
+    "summary": "Over a decade in advertising technology, in commercial and product roles. I have worked on the publisher side and now look after advertisers. I find the client, agree the terms, launch and follow through to payment. When a deal needs a product or a tool, I can brief engineering or build the prototype myself.",
     "location": {
       "city": "Novi Sad",
       "countryCode": "RS",
@@ -40,15 +40,15 @@
   },
   "work": [
     {
-      "name": "International mVAS/DCB CPA network (name on request)",
+      "name": "Golden Goose",
       "position": "Head of Advertisers Relations",
       "startDate": "2025-07",
       "location": "Remote",
-      "summary": "CPA network for mobile subscription products across 150 countries and tens of thousands of affiliates. I own the demand side: advertiser pipeline, commercial terms, pricing and traffic profitability.",
+      "summary": "International CPA network for mobile subscription products across 150 countries and tens of thousands of affiliates. Responsible for advertisers: new business, commercial terms, pricing, launches, traffic profitability and payments.",
       "highlights": [
         "Own the advertiser pipeline end to end: sourcing, terms, pricing, payout structures and renegotiation when performance moves.",
         "Judge traffic on rebill, churn, ARPU and cohort payback rather than volume at the top of the funnel.",
-        "Joined as business development for the group's self-service mVAS platform: brought advertisers onto it, ran onboarding and first launches. The platform was not mine to build.",
+        "Joined as business development for the self-service platform: brought advertisers onto it, ran onboarding and first launches. The platform was not mine to build.",
         "Markets worked: Nigeria, Kenya, Pakistan, Bangladesh, Switzerland, UAE and others, each with its own carrier billing rails and regulation.",
         "Role progression: Business Development Manager (Jul–Nov 2025) → Head of mVAS Self-Service Platform (Nov 2025 – Apr 2026) → Head of Advertisers Relations (Apr 2026 – present)."
       ],
@@ -77,8 +77,9 @@
       "location": "Tashkent, Uzbekistan",
       "summary": "Publisher monetisation products inside a telecom group.",
       "highlights": [
-        "AdExchange, SSP, header bidding, mobile SDK and non-openRTB solutions for the group's publishers.",
-        "Hands-on Google Ad Manager: ad units, line items, price floors, reporting.",
+        "Launched Google Ad Manager, integrated it with the in-house OpenRTB stack, connected several ad exchanges and trained the teams at telecom clients.",
+        "Products for publishers: AdExchange, SSP, header bidding, mobile SDK and solutions outside openRTB.",
+        "Hands-on in Google Ad Manager: ad units, line items, price floors, reporting.",
         "Worked directly with operator and publisher partners on integration, yield and commercial terms."
       ],
       "x_stack": [
@@ -124,7 +125,7 @@
       "location": "Riga, Latvia",
       "summary": "Advertising monetisation of a site network running 500M impressions a month across LATAM and Europe.",
       "highlights": [
-        "Revenue grew 1.5x: eCPM up by half, revenue to about $6K a day, from roughly $1.5M to $2.2M a year, by rebuilding the demand base.",
+        "Revenue grew from roughly $1.5M to $2.2M a year, up to about $6K a day, after we rebuilt the pool of ad networks and direct clients. eCPM up by half.",
         "Dozens of ad networks plus direct clients, each negotiated on rates, floors and terms.",
         "Internal client and product owner for the ad server the operation ran on."
       ],
@@ -364,8 +365,7 @@
         "direct vs programmatic mix",
         "yield",
         "in-app purchase",
-        "IAP",
-        "offerwall economics from the buyer side"
+        "IAP"
       ]
     },
     {
@@ -455,7 +455,7 @@
       "iGaming and betting: no operator-side experience. My only adjacent exposure is social poker at KamaGames, which is free-to-play, not real-money gaming.",
       "Crypto and web3: one project, Petabox, a storage product rather than a trading or token business.",
       "CTV: understood structurally through the same OpenRTB mechanics, but I have not run CTV demand partnerships hands-on.",
-      "Offerwall and rewarded platforms: I buy incentivised traffic as an advertiser, but I have not worked inside an offerwall platform.",
+      "Offerwall and rewarded platforms: I have set terms for incentivised traffic from the advertiser side, but I have not worked inside an offerwall platform.",
       "OEM preinstall deals with handset manufacturers: not something I have personally closed.",
       "Managing a large organisation: I have built a department from zero and led partner teams, but recent years have been senior individual ownership rather than running a forty-person function."
     ],
@@ -469,7 +469,9 @@
       "linkedin": "https://www.linkedin.com/in/pavelvasin",
       "english_speaking_sample": "https://www.youtube.com/watch?v=lk0mouZ68qA",
       "own_product": "https://nanizo.com",
-      "photo": "https://raw.githubusercontent.com/pavelvasin/cv/main/photo.jpg"
+      "photo": "https://raw.githubusercontent.com/pavelvasin/cv/main/photo.jpg",
+      "cv_pdf_en": "https://raw.githubusercontent.com/pavelvasin/cv/main/CV_Pavel_Vasin_EN.pdf",
+      "cv_pdf_ru": "https://raw.githubusercontent.com/pavelvasin/cv/main/CV_Pavel_Vasin_RU.pdf"
     },
     "not_included_here": "Age, photo and salary expectations are deliberately omitted. Ask by email."
   }
